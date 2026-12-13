@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./logo.png" alt="Dice Game Logo" width="88" />
+
 # 🎲 Dice Game
 
 **Two-Player Browser Dice Roller with Instant Page-Refresh Rolls, Dynamic DOM Image Updates, and Automated Winner Detection**
 
 Built with vanilla **HTML5**, **CSS3**, and **JavaScript** — refresh the browser to roll two six-sided dice (`dice1.png`–`dice6.png`), compare both values immediately on load, and announce **Player 1**, **Player 2**, or a **Draw** in a clean retro UI.
 
+### [Live Demo — Play Dice Game](https://sagarsen2003.github.io/Dice-Game/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-Dice_Game-2E9E7B?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Dice-Game/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -18,8 +23,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Gameplay Walkthrough
+### Live Working Site & Gameplay Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Dice-Game/  
 > Live browser capture showing the initial static template (`Refresh Me` with default `dice6.png` faces) followed by consecutive page reloads (**F5 / Browser Refresh**) rolling `5 vs 2` (`🚩 Play 1 Wins!`), `2 vs 6` (`Player 2 Wins! 🚩`), `4 vs 4` (`Draw!`), `6 vs 1` (`🚩 Play 1 Wins!`), and `3 vs 5` (`Player 2 Wins! 🚩`).
 
 <div align="center">
@@ -116,6 +122,9 @@ flowchart TD
 
 ```text
 Dice-Game/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                 # GitHub Pages static deployment workflow
 ├── docs/
 │   ├── demo/
 │   │   └── dice-demo.gif              # Animated browser-refresh gameplay walkthrough
@@ -130,7 +139,11 @@ Dice-Game/
 ├── dice4.png                          # Dice face 4 asset
 ├── dice5.png                          # Dice face 5 asset
 ├── dice6.png                          # Dice face 6 asset (default template face)
-├── index.html                         # Page markup, player blocks, Google Fonts & script tag
+├── favicon.svg                        # Scalable vector browser tab icon logo
+├── favicon.ico                        # Multi-resolution ICO favicon (16x16, 32x32, 48x48)
+├── favicon-32x32.png                  # 32x32 PNG browser tab icon
+├── logo.png                           # 256x256 Dice Game app icon & Apple touch icon
+├── index.html                         # Page markup, favicon links, player blocks & script tag
 ├── styles.css                         # Charcoal theme, Lobster/Indie Flower typography & layout
 ├── index.js                           # Random roll generation, img src updates & winner check
 └── README.md                          # Project documentation, demo & working guide
@@ -139,6 +152,10 @@ Dice-Game/
 ---
 
 ## Getting Started
+
+### Play Online
+
+- **Live App:** [sagarsen2003.github.io/Dice-Game](https://sagarsen2003.github.io/Dice-Game/) (deployed automatically from `main` via [deploy.yml](./.github/workflows/deploy.yml))
 
 ### Prerequisites
 
